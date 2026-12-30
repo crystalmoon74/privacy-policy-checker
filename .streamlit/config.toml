@@ -1,0 +1,28 @@
+[theme]
+font = "Pretendard Variable:https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+baseRadius = "full"
+
+[theme.light]
+primaryColor = "#147a2b"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf8ee"
+textColor = "#10231a"
+borderColor = "#d5ddd7"
+
+[theme.dark]
+primaryColor = "#147a2b"
+backgroundColor = "#0e1712"
+secondaryBackgroundColor = "#16261c"
+textColor = "#f1f6f2"
+borderColor = "#33453a"
+
+[server]
+maxUploadSize = 5
+fileWatcherType = "none"   # 켜 두면 첫 점검 뒤 결과가 몇 초 늦게 나온다. 코드를 바꾸면 서버를 다시 켠다
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

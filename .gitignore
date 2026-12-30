@@ -1,0 +1,8 @@
+__pycache__/
+.env
+.streamlit/secrets.toml
+data/raw/
+.venv/
+# 웹 검색에서 받은 글 전체가 든 실행 기록. 공개본은 output/ 에 있다
+local/
+.claude/

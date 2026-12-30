@@ -1,0 +1,1239 @@
+{
+ "doc": "하루조각 개인정보 처리방침\n시행일: 2026년 11월 1일\n\n하루조각(이하 \"앱\")은 하루 한 줄 일기를 쓰고 여러 기기에서 이어 보는 앱입니다. 1인 개발자가 운영하며, 이용자의 개인정보를 소중히 다룹니다.\n\n1. 수집하는 개인정보와 이용 목적\n앱은 아래 정보만 수집합니다.\n- 회원 가입과 로그인: 이메일 주소, 비밀번호\n- 일기 동기화: 이용자가 쓴 글, 첨부한 사진, 작성 시각\n- 오류 확인: 기기 모델, 운영체제 버전, 앱 버전\n- 서버 보안 점검: 서버 접속 기록(접속 일시, IP 주소)\n이름, 전화번호, 위치 정보는 수집하지 않습니다.\n\n2. 보유 기간\n- 이메일 주소와 비밀번호, 글과 사진과 작성 시각을 포함한 일기 내용은 회원 탈퇴 시까지 보유합니다.\n- 오류 확인 정보는 수집한 날부터 3개월 동안 보유합니다.\n- 서버 접속 기록은 접속한 날부터 1년 동안 보유합니다.\n\n3. 다른 곳에 주거나 맡기는 일\n앱은 이용자의 개인정보를 다른 회사에 제공하지 않습니다. 동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다. 광고와 이용 분석 도구도 넣지 않았습니다.\n\n4. 이용자가 할 수 있는 일\n설정 화면에서 언제든지 회원 탈퇴를 할 수 있습니다.\n\n5. 개인정보를 지키는 방법\n- 비밀번호는 되돌릴 수 없는 방식으로 암호화해 저장합니다.\n- 기기와 서버 사이의 통신은 모두 암호화합니다.\n- 서버에는 개발자 본인만 접속할 수 있고, 접속할 때 2단계 인증을 거칩니다.\n- 서버 접속 기록을 1년 동안 보관하고 매달 확인합니다.\n\n6. 이용 연령\n만 14세 이상만 가입할 수 있습니다. 가입 화면에서 만 14세 이상인지만 묻고 생년월일은 받지 않습니다.\n\n7. 처리방침의 변경\n내용이 바뀌면 시행 7일 전에 앱 공지로 알립니다. 궁금한 점은 앱 안의 도움말을 확인해 주세요.\n",
+ "uses_ai": false,
+ "result": {
+  "summary": "처리 목적·항목·보유기간·안전조치는 전반적으로 기재되어 있다. 파기 절차·방법과 보호책임자 또는 담당 연락처가 없고, 정보주체 권리 안내는 회원 탈퇴에 한정되어 보완이 필요하다. 제3자 제공·위탁·국외 이전 등 조건부 항목은 해당 없음으로 보이며, 국내대리인 지정 대상 여부는 별도 확인이 필요하다.",
+  "problems": [
+   {
+    "title": "파기 절차와 방법이 없음",
+    "priority": "높음",
+    "verdict": "누락",
+    "codes": [
+     "destruction"
+    ],
+    "reason": "보유 기간은 적었지만 기간 경과나 목적 달성 후의 파기 절차와 파기 방법을 안내하지 않았다.",
+    "fix": "보유기간 경과 또는 처리 목적 달성 등 불필요해진 개인정보의 파기 절차와 방법을 기재하세요.",
+    "ids": [
+     "F4"
+    ],
+    "quotes": [],
+    "basis": [
+     "LAW-30-1",
+     "LAW-21-1"
+    ],
+    "cases": [
+     {
+      "similar": "보유기간이 지난 회원 정보를 파기하지 않은 사례다.",
+      "different": "이 문서는 파기 절차·방법 자체를 기재하지 않았다.",
+      "code": "destruction",
+      "kind": "확인된 사례",
+      "id": "2026-007-052",
+      "date": "2026-04-22",
+      "respondent": "듀오정보 주식회사",
+      "violation": true,
+      "facts": "처리방침에 적은 보유기간(5년)이 지난 회원 정보 298,566건을 파기하지 않았다.",
+      "sanctions": [
+       {
+        "type": "과징금",
+        "amount": 1197000000,
+        "scope": "다른 위반의 금액"
+       },
+       {
+        "type": "과태료",
+        "amount": 13200000,
+        "scope": "다른 위반과 합계"
+       },
+       {
+        "type": "시정명령",
+        "amount": null,
+        "scope": ""
+       },
+       {
+        "type": "공표명령",
+        "amount": null,
+        "scope": ""
+       }
+      ],
+      "order": "보유기간과 처리목적 달성 기준을 명확히 하고 파기 지침을 수립·운영할 것",
+      "note": "처리방침에 적은 기간과 실제 운영이 달랐던 사례이다. 과징금은 주민등록번호 처리와 안전조치 위반에 대한 것이고, 과태료는 유출 통지·신고 위반과 합친 금액이다.",
+      "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10697&mode=8"
+     },
+     {
+      "similar": "법령상 보존 근거 없이 개인정보를 파기하지 않고 보관한 사례다.",
+      "different": "이 문서는 미파기 사실이 아니라 파기 안내의 누락이 문제다.",
+      "code": "destruction",
+      "kind": "확인된 사례",
+      "id": "2026-217-388",
+      "date": "2026-09-09",
+      "respondent": "㈜좋은책신사고",
+      "violation": true,
+      "facts": "법령에 따른 보존 근거 없이 퇴직자의 개인정보를 파기하지 않고 보관했다.",
+      "sanctions": [
+       {
+        "type": "과태료",
+        "amount": 10200000,
+        "scope": "이 위반만"
+       },
+       {
+        "type": "시정명령",
+        "amount": null,
+        "scope": ""
+       },
+       {
+        "type": "경고",
+        "amount": null,
+        "scope": ""
+       }
+      ],
+      "order": "보존할 필요가 없어진 퇴직자의 개인정보를 파기할 것",
+      "note": "최근 3년 안에 같은 위반으로 처분받은 적이 있어 2회 위반 기준금액이 적용됐다.",
+      "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=11067&mode=8"
+     }
+    ],
+    "penalties": [
+     {
+      "issues": [
+       "purpose",
+       "fields",
+       "retention",
+       "destruction",
+       "rights",
+       "contact",
+       "security",
+       "third_party",
+       "pseudonym",
+       "cookies",
+       "overseas_direct"
+      ],
+      "type": "과태료",
+      "law": "LAW-75-4",
+      "clause": "8.",
+      "limit": "1천만원 이하",
+      "when": "처리방침을 정하지 않거나 공개하지 않은 경우. 일부 항목이 빠진 것만으로 과태료가 정해지지는 않으며, 시정명령에 그친 사례가 있다",
+      "first_offence": null
+     },
+     {
+      "issues": [
+       "destruction"
+      ],
+      "type": "과태료",
+      "law": "LAW-75-2",
+      "clause": "4.",
+      "limit": "3천만원 이하",
+      "when": "실제로 파기하지 않은 경우. 문서에 파기 방법이 없는 것과는 다르다",
+      "first_offence": null
+     }
+    ]
+   },
+   {
+    "title": "보호책임자 또는 담당 연락처가 없음",
+    "priority": "높음",
+    "verdict": "누락",
+    "codes": [
+     "contact"
+    ],
+    "reason": "도움말 안내만 있을 뿐 보호책임자 성명 또는 담당 부서명과 전화번호 등 연락처가 없다.",
+    "fix": "개인정보 보호책임자의 성명 또는 개인정보 보호업무·고충처리 담당 부서명과 전화번호 등 연락처를 기재하세요.",
+    "ids": [
+     "F6"
+    ],
+    "quotes": [
+     "내용이 바뀌면 시행 7일 전에 앱 공지로 알립니다.",
+     "궁금한 점은 앱 안의 도움말을 확인해 주세요."
+    ],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "cases": [
+     {
+      "similar": "보호책임자 등 연락처가 처리방침에 포함되지 않은 사례다.",
+      "different": "이 문서는 앱 도움말만 안내하고 구체적 연락처를 제시하지 않는다.",
+      "code": "contact",
+      "kind": "확인된 사례",
+      "id": "2023-224-525",
+      "date": "2023-12-27",
+      "respondent": "비공개",
+      "violation": true,
+      "facts": "처리 목적, 보유기간, 제3자 제공, 위탁, 권리 행사 방법, 보호책임자 등이 포함된 처리방침을 정하지 않았다.",
+      "sanctions": [
+       {
+        "type": "과태료",
+        "amount": 4000000,
+        "scope": "다른 위반과 합계"
+       },
+       {
+        "type": "결과 공표",
+        "amount": null,
+        "scope": ""
+       }
+      ],
+      "order": "",
+      "note": "동의받을 때 알릴 사항(제15조제2항) 위반과 합친 금액이다.",
+      "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=6423&mode=8"
+     }
+    ],
+    "penalties": [
+     {
+      "issues": [
+       "purpose",
+       "fields",
+       "retention",
+       "destruction",
+       "rights",
+       "contact",
+       "security",
+       "third_party",
+       "pseudonym",
+       "cookies",
+       "overseas_direct"
+      ],
+      "type": "과태료",
+      "law": "LAW-75-4",
+      "clause": "8.",
+      "limit": "1천만원 이하",
+      "when": "처리방침을 정하지 않거나 공개하지 않은 경우. 일부 항목이 빠진 것만으로 과태료가 정해지지는 않으며, 시정명령에 그친 사례가 있다",
+      "first_offence": null
+     }
+    ]
+   },
+   {
+    "title": "회원 탈퇴만 안내하고 권리·대리인 절차가 부족",
+    "priority": "높음",
+    "verdict": "미흡",
+    "codes": [
+     "rights"
+    ],
+    "reason": "회원 탈퇴 방법은 있으나 정보주체의 권리·의무 전반과 법정대리인의 권리 및 각 권리의 행사 방법이 충분히 안내되지 않았다.",
+    "fix": "열람·정정·삭제·처리정지 등 해당 권리와 법정대리인의 행사 방법, 접수·처리 절차를 구체적으로 기재하세요.",
+    "ids": [
+     "F5"
+    ],
+    "quotes": [
+     "설정 화면에서 언제든지 회원 탈퇴를 할 수 있습니다."
+    ],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "cases": [
+     {
+      "similar": "정보주체 권리 행사 방법이 처리방침에 포함되지 않은 사례다.",
+      "different": "이 문서는 회원 탈퇴 방법만 제한적으로 안내한다.",
+      "code": "rights",
+      "kind": "확인된 사례",
+      "id": "2023-224-525",
+      "date": "2023-12-27",
+      "respondent": "비공개",
+      "violation": true,
+      "facts": "처리 목적, 보유기간, 제3자 제공, 위탁, 권리 행사 방법, 보호책임자 등이 포함된 처리방침을 정하지 않았다.",
+      "sanctions": [
+       {
+        "type": "과태료",
+        "amount": 4000000,
+        "scope": "다른 위반과 합계"
+       },
+       {
+        "type": "결과 공표",
+        "amount": null,
+        "scope": ""
+       }
+      ],
+      "order": "",
+      "note": "동의받을 때 알릴 사항(제15조제2항) 위반과 합친 금액이다.",
+      "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=6423&mode=8"
+     }
+    ],
+    "penalties": [
+     {
+      "issues": [
+       "purpose",
+       "fields",
+       "retention",
+       "destruction",
+       "rights",
+       "contact",
+       "security",
+       "third_party",
+       "pseudonym",
+       "cookies",
+       "overseas_direct"
+      ],
+      "type": "과태료",
+      "law": "LAW-75-4",
+      "clause": "8.",
+      "limit": "1천만원 이하",
+      "when": "처리방침을 정하지 않거나 공개하지 않은 경우. 일부 항목이 빠진 것만으로 과태료가 정해지지는 않으며, 시정명령에 그친 사례가 있다",
+      "first_offence": null
+     }
+    ]
+   },
+   {
+    "title": "국내대리인 지정 대상 여부 확인 필요",
+    "priority": "낮음",
+    "verdict": "확인 필요",
+    "codes": [
+     "domestic_agent"
+    ],
+    "reason": "국내 운영이라고 되어 있어 국내대리인이 필요하지 않을 가능성이 크지만, 운영자의 국내 주소·영업소와 법령상 지정 대상 규모를 문서만으로 확인할 수 없다.",
+    "fix": "국내 주소·영업소 및 지정 대상 여부를 확인하고, 지정 대상이면 대리인의 성명, 주소, 전화번호, 전자우편 주소를 기재하세요.",
+    "ids": [
+     "F15"
+    ],
+    "quotes": [
+     "1인 개발자가 운영하며, 이용자의 개인정보를 소중히 다룹니다.",
+     "동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다."
+    ],
+    "basis": [
+     "LAW-31_2-1",
+     "LAW-31_2-4"
+    ],
+    "cases": [],
+    "penalties": [
+     {
+      "issues": [
+       "domestic_agent"
+      ],
+      "type": "과태료",
+      "law": "LAW-75-4",
+      "clause": "9의2.",
+      "limit": "1천만원 이하",
+      "when": "국내대리인을 지정하고도 처리방침에 정보를 넣지 않은 경우",
+      "first_offence": null
+     },
+     {
+      "issues": [
+       "domestic_agent"
+      ],
+      "type": "과태료",
+      "law": "LAW-75-3",
+      "clause": "2.",
+      "limit": "2천만원 이하",
+      "when": "지정 대상인데 국내대리인을 지정하지 않은 경우",
+      "first_offence": null
+     }
+    ]
+   }
+  ],
+  "ai": false,
+  "passed": [
+   {
+    "code": "purpose",
+    "verdict": "충족",
+    "title": "처리 목적이 항목별로 제시됨",
+    "quotes": [
+     "- 회원 가입과 로그인: 이메일 주소, 비밀번호",
+     "- 일기 동기화: 이용자가 쓴 글, 첨부한 사진, 작성 시각",
+     "- 오류 확인: 기기 모델, 운영체제 버전, 앱 버전",
+     "- 서버 보안 점검: 서버 접속 기록(접속 일시, IP 주소)"
+    ],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "reason": "회원가입·동기화·오류 확인·보안 점검의 처리 목적이 개인정보 항목과 함께 구분되어 있다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F1"
+   },
+   {
+    "code": "fields",
+    "verdict": "충족",
+    "title": "처리하는 개인정보 항목을 구체적으로 공개",
+    "quotes": [
+     "- 회원 가입과 로그인: 이메일 주소, 비밀번호",
+     "- 일기 동기화: 이용자가 쓴 글, 첨부한 사진, 작성 시각",
+     "- 오류 확인: 기기 모델, 운영체제 버전, 앱 버전",
+     "- 서버 보안 점검: 서버 접속 기록(접속 일시, IP 주소)",
+     "이름, 전화번호, 위치 정보는 수집하지 않습니다."
+    ],
+    "basis": [
+     "DEC-31-1"
+    ],
+    "reason": "목적별 수집 항목과 수집하지 않는 항목이 구체적으로 기재되어 있다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F2"
+   },
+   {
+    "code": "retention",
+    "verdict": "충족",
+    "title": "항목별 보유 기간이 기재됨",
+    "quotes": [
+     "- 이메일 주소와 비밀번호, 글과 사진과 작성 시각을 포함한 일기 내용은 회원 탈퇴 시까지 보유합니다.",
+     "- 오류 확인 정보는 수집한 날부터 3개월 동안 보유합니다.",
+     "- 서버 접속 기록은 접속한 날부터 1년 동안 보유합니다."
+    ],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "reason": "주요 개인정보별 보유 기간 또는 보유 종료 시점이 제시되어 있다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F3"
+   },
+   {
+    "code": "security",
+    "verdict": "충족",
+    "title": "기술적·관리적 안전조치를 공개",
+    "quotes": [
+     "- 비밀번호는 되돌릴 수 없는 방식으로 암호화해 저장합니다.",
+     "- 기기와 서버 사이의 통신은 모두 암호화합니다.",
+     "- 서버에는 개발자 본인만 접속할 수 있고, 접속할 때 2단계 인증을 거칩니다.",
+     "- 서버 접속 기록을 1년 동안 보관하고 매달 확인합니다."
+    ],
+    "basis": [
+     "DEC-31-1"
+    ],
+    "reason": "암호화, 접근권한 제한, 2단계 인증, 접속기록 보관·점검 등 안전성 확보 조치가 기재되어 있다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F7"
+   }
+  ],
+  "not_applied": [
+   {
+    "code": "third_party",
+    "verdict": "해당 없음",
+    "title": "제3자 제공을 하지 않는다고 명시",
+    "quotes": [
+     "앱은 이용자의 개인정보를 다른 회사에 제공하지 않습니다."
+    ],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "reason": "개인정보를 다른 회사에 제공하지 않는다고 명시하고 있어 제3자 제공 사항은 해당하지 않는다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F8"
+   },
+   {
+    "code": "outsourcing",
+    "verdict": "해당 없음",
+    "title": "개인정보 처리 위탁을 하지 않음",
+    "quotes": [
+     "개인정보를 다루는 일을 외부에 맡기지 않습니다."
+    ],
+    "basis": [
+     "LAW-30-1",
+     "LAW-26-2"
+    ],
+    "reason": "개인정보 처리 업무를 외부에 맡기지 않는다고 명시하고 있어 위탁 업무와 수탁자 공개 사항은 해당하지 않는다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F9"
+   },
+   {
+    "code": "overseas",
+    "verdict": "해당 없음",
+    "title": "국외 이전 내용이 확인되지 않음",
+    "quotes": [
+     "동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다."
+    ],
+    "basis": [
+     "DEC-31-1",
+     "LAW-28_8-1",
+     "LAW-28_8-2"
+    ],
+    "reason": "서버를 국내에서 직접 운영하고 외부 위탁을 하지 않는다고 기재되어 국외 이전 내용이 없다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F10"
+   },
+   {
+    "code": "sensitive",
+    "verdict": "해당 없음",
+    "title": "민감정보 처리 내용이 없음",
+    "quotes": [
+     "이름, 전화번호, 위치 정보는 수집하지 않습니다."
+    ],
+    "basis": [
+     "LAW-30-1",
+     "LAW-23-3"
+    ],
+    "reason": "처리방침에 민감정보를 수집·공개하는 내용이 없어 민감정보 공개 가능성 및 비공개 선택 안내가 해당하지 않는다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F11"
+   },
+   {
+    "code": "pseudonym",
+    "verdict": "해당 없음",
+    "title": "가명정보 처리 내용이 없음",
+    "quotes": [],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "reason": "가명정보를 처리한다는 내용이 문서에 없다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F12"
+   },
+   {
+    "code": "cookies",
+    "verdict": "해당 없음",
+    "title": "자동 수집 장치 관련 내용이 없음",
+    "quotes": [
+     "광고와 이용 분석 도구도 넣지 않았습니다."
+    ],
+    "basis": [
+     "LAW-30-1"
+    ],
+    "reason": "쿠키 등 개인정보 자동 수집 장치를 설치·운영한다는 내용이 없어 해당 사항이 확인되지 않는다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F13"
+   },
+   {
+    "code": "overseas_direct",
+    "verdict": "해당 없음",
+    "title": "국외에서 직접 수집하는 내용이 없음",
+    "quotes": [
+     "동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다."
+    ],
+    "basis": [
+     "DEC-31-1"
+    ],
+    "reason": "국외에서 국내 정보주체의 개인정보를 직접 수집·처리한다는 내용이 없고 국내 운영으로 기재되어 있다.",
+    "fix": "",
+    "priority": "낮음",
+    "id": "F14"
+   }
+  ],
+  "unchecked": [],
+  "missing": [
+   "국내대리인 지정 대상 판단에 필요한 운영자의 국내 주소·영업소 및 매출액·보유 규모가 문서에 없다."
+  ],
+  "web_note": "",
+  "links": [
+   {
+    "id": "2025-015-225",
+    "code": "purpose",
+    "similar": "서비스의 비회원 개인정보 수집 목적이 처리방침에서 빠진 사례다.",
+    "different": "이 문서는 주요 이용 목적을 항목별로 공개하고 있다.",
+    "evidence": ""
+   },
+   {
+    "id": "2023-224-525",
+    "code": "purpose",
+    "similar": "처리 목적이 처리방침에 포함되지 않은 사례다.",
+    "different": "이 문서는 회원가입·동기화 등 목적을 기재했다.",
+    "evidence": ""
+   },
+   {
+    "id": "2025-015-225",
+    "code": "fields",
+    "similar": "비회원 수집 개인정보 항목이 처리방침에서 빠진 사례다.",
+    "different": "이 문서는 목적별 개인정보 항목을 기재했다.",
+    "evidence": ""
+   },
+   {
+    "id": "2023-224-525",
+    "code": "retention",
+    "similar": "처리방침에 보유기간이 포함되지 않은 사례다.",
+    "different": "이 문서는 개인정보별 보유기간을 기재했다.",
+    "evidence": ""
+   },
+   {
+    "id": "2026-007-052",
+    "code": "retention",
+    "similar": "처리방침에 적은 보유기간과 실제 보관이 문제 된 사례다.",
+    "different": "이 문서는 보유기간을 제시했으나 실제 파기 여부는 확인되지 않는다.",
+    "evidence": ""
+   },
+   {
+    "id": "2026-007-052",
+    "code": "destruction",
+    "similar": "보유기간이 지난 회원 정보를 파기하지 않은 사례다.",
+    "different": "이 문서는 파기 절차·방법 자체를 기재하지 않았다.",
+    "evidence": ""
+   },
+   {
+    "id": "2026-217-388",
+    "code": "destruction",
+    "similar": "법령상 보존 근거 없이 개인정보를 파기하지 않고 보관한 사례다.",
+    "different": "이 문서는 미파기 사실이 아니라 파기 안내의 누락이 문제다.",
+    "evidence": ""
+   },
+   {
+    "id": "2023-224-525",
+    "code": "rights",
+    "similar": "정보주체 권리 행사 방법이 처리방침에 포함되지 않은 사례다.",
+    "different": "이 문서는 회원 탈퇴 방법만 제한적으로 안내한다.",
+    "evidence": ""
+   },
+   {
+    "id": "2023-224-525",
+    "code": "contact",
+    "similar": "보호책임자 등 연락처가 처리방침에 포함되지 않은 사례다.",
+    "different": "이 문서는 앱 도움말만 안내하고 구체적 연락처를 제시하지 않는다.",
+    "evidence": ""
+   },
+   {
+    "id": "WEB-6",
+    "code": "security",
+    "similar": "접근통제 등 안전조치를 소홀히 해 개인정보가 유출된 사례다.",
+    "different": "이 문서는 접근 제한과 2단계 인증 등 조치를 공개하고 있다.",
+    "evidence": "이들 사업자는 모두 개인정보처리시스템에 대한 접근통제 등 안전조치를 소홀히 하여 개인정보가 유출됐으며"
+   },
+   {
+    "id": "2025-011-033",
+    "code": "third_party",
+    "similar": "제3자 제공 사항이 처리방침에서 빠진 사례다.",
+    "different": "이 문서는 다른 회사에 제공하지 않는다고 명시한다.",
+    "evidence": ""
+   },
+   {
+    "id": "2023-224-525",
+    "code": "third_party",
+    "similar": "제3자 제공 사항을 처리방침에 포함하지 않은 사례다.",
+    "different": "이 문서는 제3자 제공을 하지 않는다는 내용을 공개한다.",
+    "evidence": ""
+   },
+   {
+    "id": "2026-217-386",
+    "code": "outsourcing",
+    "similar": "위탁 업무 내용과 수탁자 공개가 문제 된 사례다.",
+    "different": "이 문서는 외부 위탁을 하지 않는다고 명시한다.",
+    "evidence": ""
+   },
+   {
+    "id": "2021-013-101",
+    "code": "outsourcing",
+    "similar": "위탁 업무 내용과 수탁자 공개가 문제 된 사례다.",
+    "different": "이 문서는 국외·외부 위탁 자체가 없다고 설명한다.",
+    "evidence": ""
+   },
+   {
+    "id": "2025-203-65",
+    "code": "overseas",
+    "similar": "국외 처리위탁과 법정 고지 사항 공개가 문제 된 사례다.",
+    "different": "이 문서는 국내 직접 운영과 외부 위탁 금지를 기재한다.",
+    "evidence": ""
+   },
+   {
+    "id": "2021-013-101",
+    "code": "overseas",
+    "similar": "국외 이전 고지 사항과 위탁 공개가 함께 문제 된 사례다.",
+    "different": "이 문서는 국외 이전 사실을 기재하지 않고 국내 운영으로 설명한다.",
+    "evidence": ""
+   }
+  ],
+  "final_problems": []
+ },
+ "budget": {
+  "search_law": 5,
+  "search_cases": 4,
+  "search_web": 3
+ },
+ "calls": [
+  {
+   "tool": "search_law",
+   "args": {
+    "query": "LAW-30-1 DEC-31-1 LAW-21-1"
+   }
+  },
+  {
+   "tool": "search_law",
+   "args": {
+    "query": "LAW-26-2 LAW-28_8-1 LAW-28_8-2"
+   }
+  },
+  {
+   "tool": "search_law",
+   "args": {
+    "query": "LAW-23-3 LAW-31_2-1 LAW-31_2-4"
+   }
+  },
+  {
+   "tool": "search_law",
+   "args": {
+    "query": "LAW-30-1 LAW-26-2 LAW-28_8-2"
+   }
+  },
+  {
+   "tool": "search_law",
+   "args": {
+    "query": "DEC-31-1 LAW-30-1 LAW-31_2-4"
+   }
+  },
+  {
+   "tool": "search_cases",
+   "args": {
+    "codes": [
+     "purpose",
+     "fields",
+     "retention"
+    ]
+   }
+  },
+  {
+   "tool": "search_cases",
+   "args": {
+    "codes": [
+     "destruction",
+     "rights",
+     "contact"
+    ]
+   }
+  },
+  {
+   "tool": "search_cases",
+   "args": {
+    "codes": [
+     "security",
+     "third_party",
+     "outsourcing"
+    ]
+   }
+  },
+  {
+   "tool": "search_cases",
+   "args": {
+    "codes": [
+     "overseas",
+     "sensitive",
+     "pseudonym"
+    ]
+   }
+  },
+  {
+   "tool": "search_web",
+   "args": {
+    "code": "security"
+   }
+  },
+  {
+   "tool": "search_web",
+   "args": {
+    "code": "cookies"
+   }
+  },
+  {
+   "tool": "search_web",
+   "args": {
+    "code": "pseudonym"
+   }
+  }
+ ],
+ "raw_findings": [
+  {
+   "code": "purpose",
+   "verdict": "충족",
+   "title": "처리 목적이 항목별로 제시됨",
+   "quotes": [
+    "- 회원 가입과 로그인: 이메일 주소, 비밀번호",
+    "- 일기 동기화: 이용자가 쓴 글, 첨부한 사진, 작성 시각",
+    "- 오류 확인: 기기 모델, 운영체제 버전, 앱 버전",
+    "- 서버 보안 점검: 서버 접속 기록(접속 일시, IP 주소)"
+   ],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "회원가입·동기화·오류 확인·보안 점검의 처리 목적이 개인정보 항목과 함께 구분되어 있다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "fields",
+   "verdict": "충족",
+   "title": "처리하는 개인정보 항목을 구체적으로 공개",
+   "quotes": [
+    "- 회원 가입과 로그인: 이메일 주소, 비밀번호",
+    "- 일기 동기화: 이용자가 쓴 글, 첨부한 사진, 작성 시각",
+    "- 오류 확인: 기기 모델, 운영체제 버전, 앱 버전",
+    "- 서버 보안 점검: 서버 접속 기록(접속 일시, IP 주소)",
+    "이름, 전화번호, 위치 정보는 수집하지 않습니다."
+   ],
+   "basis": [
+    "DEC-31-1"
+   ],
+   "reason": "목적별 수집 항목과 수집하지 않는 항목이 구체적으로 기재되어 있다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "retention",
+   "verdict": "충족",
+   "title": "항목별 보유 기간이 기재됨",
+   "quotes": [
+    "- 이메일 주소와 비밀번호, 글과 사진과 작성 시각을 포함한 일기 내용은 회원 탈퇴 시까지 보유합니다.",
+    "- 오류 확인 정보는 수집한 날부터 3개월 동안 보유합니다.",
+    "- 서버 접속 기록은 접속한 날부터 1년 동안 보유합니다."
+   ],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "주요 개인정보별 보유 기간 또는 보유 종료 시점이 제시되어 있다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "destruction",
+   "verdict": "누락",
+   "title": "파기 절차와 방법이 없음",
+   "quotes": [],
+   "basis": [
+    "LAW-30-1",
+    "LAW-21-1"
+   ],
+   "reason": "보유 기간은 적었지만 기간 경과나 목적 달성 후의 파기 절차와 파기 방법을 안내하지 않았다.",
+   "fix": "보유기간 경과 또는 처리 목적 달성 등 불필요해진 개인정보의 파기 절차와 방법을 기재하세요.",
+   "priority": "높음"
+  },
+  {
+   "code": "rights",
+   "verdict": "미흡",
+   "title": "회원 탈퇴만 안내하고 권리·대리인 절차가 부족",
+   "quotes": [
+    "설정 화면에서 언제든지 회원 탈퇴를 할 수 있습니다."
+   ],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "회원 탈퇴 방법은 있으나 정보주체의 권리·의무 전반과 법정대리인의 권리 및 각 권리의 행사 방법이 충분히 안내되지 않았다.",
+   "fix": "열람·정정·삭제·처리정지 등 해당 권리와 법정대리인의 행사 방법, 접수·처리 절차를 구체적으로 기재하세요.",
+   "priority": "높음"
+  },
+  {
+   "code": "contact",
+   "verdict": "누락",
+   "title": "보호책임자 또는 담당 연락처가 없음",
+   "quotes": [
+    "내용이 바뀌면 시행 7일 전에 앱 공지로 알립니다.",
+    "궁금한 점은 앱 안의 도움말을 확인해 주세요."
+   ],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "도움말 안내만 있을 뿐 보호책임자 성명 또는 담당 부서명과 전화번호 등 연락처가 없다.",
+   "fix": "개인정보 보호책임자의 성명 또는 개인정보 보호업무·고충처리 담당 부서명과 전화번호 등 연락처를 기재하세요.",
+   "priority": "높음"
+  },
+  {
+   "code": "security",
+   "verdict": "충족",
+   "title": "기술적·관리적 안전조치를 공개",
+   "quotes": [
+    "- 비밀번호는 되돌릴 수 없는 방식으로 암호화해 저장합니다.",
+    "- 기기와 서버 사이의 통신은 모두 암호화합니다.",
+    "- 서버에는 개발자 본인만 접속할 수 있고, 접속할 때 2단계 인증을 거칩니다.",
+    "- 서버 접속 기록을 1년 동안 보관하고 매달 확인합니다."
+   ],
+   "basis": [
+    "DEC-31-1"
+   ],
+   "reason": "암호화, 접근권한 제한, 2단계 인증, 접속기록 보관·점검 등 안전성 확보 조치가 기재되어 있다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "third_party",
+   "verdict": "해당 없음",
+   "title": "제3자 제공을 하지 않는다고 명시",
+   "quotes": [
+    "앱은 이용자의 개인정보를 다른 회사에 제공하지 않습니다."
+   ],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "개인정보를 다른 회사에 제공하지 않는다고 명시하고 있어 제3자 제공 사항은 해당하지 않는다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "outsourcing",
+   "verdict": "해당 없음",
+   "title": "개인정보 처리 위탁을 하지 않음",
+   "quotes": [
+    "개인정보를 다루는 일을 외부에 맡기지 않습니다."
+   ],
+   "basis": [
+    "LAW-30-1",
+    "LAW-26-2"
+   ],
+   "reason": "개인정보 처리 업무를 외부에 맡기지 않는다고 명시하고 있어 위탁 업무와 수탁자 공개 사항은 해당하지 않는다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "overseas",
+   "verdict": "해당 없음",
+   "title": "국외 이전 내용이 확인되지 않음",
+   "quotes": [
+    "동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다."
+   ],
+   "basis": [
+    "DEC-31-1",
+    "LAW-28_8-1",
+    "LAW-28_8-2"
+   ],
+   "reason": "서버를 국내에서 직접 운영하고 외부 위탁을 하지 않는다고 기재되어 국외 이전 내용이 없다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "sensitive",
+   "verdict": "해당 없음",
+   "title": "민감정보 처리 내용이 없음",
+   "quotes": [
+    "이름, 전화번호, 위치 정보는 수집하지 않습니다."
+   ],
+   "basis": [
+    "LAW-30-1",
+    "LAW-23-3"
+   ],
+   "reason": "처리방침에 민감정보를 수집·공개하는 내용이 없어 민감정보 공개 가능성 및 비공개 선택 안내가 해당하지 않는다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "pseudonym",
+   "verdict": "해당 없음",
+   "title": "가명정보 처리 내용이 없음",
+   "quotes": [],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "가명정보를 처리한다는 내용이 문서에 없다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "cookies",
+   "verdict": "해당 없음",
+   "title": "자동 수집 장치 관련 내용이 없음",
+   "quotes": [
+    "광고와 이용 분석 도구도 넣지 않았습니다."
+   ],
+   "basis": [
+    "LAW-30-1"
+   ],
+   "reason": "쿠키 등 개인정보 자동 수집 장치를 설치·운영한다는 내용이 없어 해당 사항이 확인되지 않는다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "overseas_direct",
+   "verdict": "해당 없음",
+   "title": "국외에서 직접 수집하는 내용이 없음",
+   "quotes": [
+    "동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다."
+   ],
+   "basis": [
+    "DEC-31-1"
+   ],
+   "reason": "국외에서 국내 정보주체의 개인정보를 직접 수집·처리한다는 내용이 없고 국내 운영으로 기재되어 있다.",
+   "fix": "",
+   "priority": "낮음"
+  },
+  {
+   "code": "domestic_agent",
+   "verdict": "확인 필요",
+   "title": "국내대리인 지정 대상 여부 확인 필요",
+   "quotes": [
+    "1인 개발자가 운영하며, 이용자의 개인정보를 소중히 다룹니다.",
+    "동기화 서버는 개발자가 국내에서 직접 운영하며, 개인정보를 다루는 일을 외부에 맡기지 않습니다."
+   ],
+   "basis": [
+    "LAW-31_2-1",
+    "LAW-31_2-4"
+   ],
+   "reason": "국내 운영이라고 되어 있어 국내대리인이 필요하지 않을 가능성이 크지만, 운영자의 국내 주소·영업소와 법령상 지정 대상 규모를 문서만으로 확인할 수 없다.",
+   "fix": "국내 주소·영업소 및 지정 대상 여부를 확인하고, 지정 대상이면 대리인의 성명, 주소, 전화번호, 전자우편 주소를 기재하세요.",
+   "priority": "낮음"
+  }
+ ],
+ "raw_links": [
+  {
+   "id": "2025-015-225",
+   "code": "purpose",
+   "similar": "서비스의 비회원 개인정보 수집 목적이 처리방침에서 빠진 사례다.",
+   "different": "이 문서는 주요 이용 목적을 항목별로 공개하고 있다.",
+   "evidence": ""
+  },
+  {
+   "id": "2023-224-525",
+   "code": "purpose",
+   "similar": "처리 목적이 처리방침에 포함되지 않은 사례다.",
+   "different": "이 문서는 회원가입·동기화 등 목적을 기재했다.",
+   "evidence": ""
+  },
+  {
+   "id": "2025-015-225",
+   "code": "fields",
+   "similar": "비회원 수집 개인정보 항목이 처리방침에서 빠진 사례다.",
+   "different": "이 문서는 목적별 개인정보 항목을 기재했다.",
+   "evidence": ""
+  },
+  {
+   "id": "2023-224-525",
+   "code": "retention",
+   "similar": "처리방침에 보유기간이 포함되지 않은 사례다.",
+   "different": "이 문서는 개인정보별 보유기간을 기재했다.",
+   "evidence": ""
+  },
+  {
+   "id": "2026-007-052",
+   "code": "retention",
+   "similar": "처리방침에 적은 보유기간과 실제 보관이 문제 된 사례다.",
+   "different": "이 문서는 보유기간을 제시했으나 실제 파기 여부는 확인되지 않는다.",
+   "evidence": ""
+  },
+  {
+   "id": "2026-007-052",
+   "code": "destruction",
+   "similar": "보유기간이 지난 회원 정보를 파기하지 않은 사례다.",
+   "different": "이 문서는 파기 절차·방법 자체를 기재하지 않았다.",
+   "evidence": ""
+  },
+  {
+   "id": "2026-217-388",
+   "code": "destruction",
+   "similar": "법령상 보존 근거 없이 개인정보를 파기하지 않고 보관한 사례다.",
+   "different": "이 문서는 미파기 사실이 아니라 파기 안내의 누락이 문제다.",
+   "evidence": ""
+  },
+  {
+   "id": "2023-224-525",
+   "code": "rights",
+   "similar": "정보주체 권리 행사 방법이 처리방침에 포함되지 않은 사례다.",
+   "different": "이 문서는 회원 탈퇴 방법만 제한적으로 안내한다.",
+   "evidence": ""
+  },
+  {
+   "id": "2023-224-525",
+   "code": "contact",
+   "similar": "보호책임자 등 연락처가 처리방침에 포함되지 않은 사례다.",
+   "different": "이 문서는 앱 도움말만 안내하고 구체적 연락처를 제시하지 않는다.",
+   "evidence": ""
+  },
+  {
+   "id": "WEB-6",
+   "code": "security",
+   "similar": "접근통제 등 안전조치를 소홀히 해 개인정보가 유출된 사례다.",
+   "different": "이 문서는 접근 제한과 2단계 인증 등 조치를 공개하고 있다.",
+   "evidence": "이들 사업자는 모두 개인정보처리시스템에 대한 접근통제 등 안전조치를 소홀히 하여 개인정보가 유출됐으며"
+  },
+  {
+   "id": "WEB-10",
+   "code": "security",
+   "similar": "외부 접속 시 2차 인증 등 안전한 인증수단이 문제 된 사례다.",
+   "different": "이 문서는 서버 접속 시 2단계 인증을 기재하고 있다.",
+   "evidence": "개인정보취급자가 정보통신망을 통해 외부에서 개인정보처리시스템에 접속 시 2차 인증 등 안전한 인증수단을 적용하지 않고"
+  },
+  {
+   "id": "2025-011-033",
+   "code": "third_party",
+   "similar": "제3자 제공 사항이 처리방침에서 빠진 사례다.",
+   "different": "이 문서는 다른 회사에 제공하지 않는다고 명시한다.",
+   "evidence": ""
+  },
+  {
+   "id": "2023-224-525",
+   "code": "third_party",
+   "similar": "제3자 제공 사항을 처리방침에 포함하지 않은 사례다.",
+   "different": "이 문서는 제3자 제공을 하지 않는다는 내용을 공개한다.",
+   "evidence": ""
+  },
+  {
+   "id": "2026-217-386",
+   "code": "outsourcing",
+   "similar": "위탁 업무 내용과 수탁자 공개가 문제 된 사례다.",
+   "different": "이 문서는 외부 위탁을 하지 않는다고 명시한다.",
+   "evidence": ""
+  },
+  {
+   "id": "2021-013-101",
+   "code": "outsourcing",
+   "similar": "위탁 업무 내용과 수탁자 공개가 문제 된 사례다.",
+   "different": "이 문서는 국외·외부 위탁 자체가 없다고 설명한다.",
+   "evidence": ""
+  },
+  {
+   "id": "2025-203-65",
+   "code": "overseas",
+   "similar": "국외 처리위탁과 법정 고지 사항 공개가 문제 된 사례다.",
+   "different": "이 문서는 국내 직접 운영과 외부 위탁 금지를 기재한다.",
+   "evidence": ""
+  },
+  {
+   "id": "2021-013-101",
+   "code": "overseas",
+   "similar": "국외 이전 고지 사항과 위탁 공개가 함께 문제 된 사례다.",
+   "different": "이 문서는 국외 이전 사실을 기재하지 않고 국내 운영으로 설명한다.",
+   "evidence": ""
+  }
+ ],
+ "codes": [
+  "purpose",
+  "fields",
+  "retention",
+  "destruction",
+  "rights",
+  "contact",
+  "security",
+  "third_party",
+  "outsourcing",
+  "overseas",
+  "sensitive",
+  "pseudonym",
+  "cookies",
+  "overseas_direct",
+  "domestic_agent"
+ ],
+ "web_rows": [
+  {
+   "id": "WEB-1",
+   "code": "cookies",
+   "title": "개인정보보호위원회",
+   "url": "https://www.pipc.go.kr/np/default/page.do?mCode=H010000000",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-2",
+   "code": "cookies",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10125",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-3",
+   "code": "cookies",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12010",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-4",
+   "code": "cookies",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12647",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-5",
+   "code": "cookies",
+   "title": "개인정보 처리방침 | 대한민국 정책브리핑",
+   "url": "https://m.korea.kr/etc/privacy.do",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-6",
+   "code": "security",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12242",
+   "content": "이들 사업자는 모두 개인정보처리시스템에 대한 접근통제 등 안전조치를 소홀히 하여 개인정보가 유출됐으며",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-7",
+   "code": "security",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12010",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-8",
+   "code": "security",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000%22&nttId=10956",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-9",
+   "code": "security",
+   "title": "국가법령정보센터 | 조문정보",
+   "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034294383",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-10",
+   "code": "security",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=9988",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-11",
+   "code": "pseudonym",
+   "title": "AI 챗봇 '이루다' 관련 조사 결과 발표 - 정책뉴스 | 뉴스 | 대한민국 정책브리핑",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=156449232",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-12",
+   "code": "pseudonym",
+   "title": "개인정보보호위원회",
+   "url": "https://www.pipc.go.kr/np/default/agenda.do?op=view&mCode=E030010000&idxId=2021-0257",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-13",
+   "code": "pseudonym",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/default/page.do?mCode=G010010000&amp%3BschTypeCd=3",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-14",
+   "code": "pseudonym",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/default/agenda.do?idxId=2026-0070&mCode=E030010000&op=view",
+   "content": "",
+   "searched": "2026-12-30"
+  },
+  {
+   "id": "WEB-15",
+   "code": "pseudonym",
+   "title": "개인정보보호위원회",
+   "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do;jsessionid=arDNUIa0+I-p293R4XJbUXEh.pips_home_jboss21?bbsId=BS212&mCode=C040030000&nttId=12177",
+   "content": "",
+   "searched": "2026-12-30"
+  }
+ ],
+ "web_queries": [
+  {
+   "code": "cookies",
+   "query": "개인정보보호위원회 처리방침 쿠키 등 자동 수집 장치와 거부 방법 위반 과징금 과태료 의결",
+   "official": true,
+   "date": "2026-12-30"
+  },
+  {
+   "code": "security",
+   "query": "개인정보보호위원회 처리방침 안전성 확보 조치 위반 과징금 과태료 의결",
+   "official": true,
+   "date": "2026-12-30"
+  },
+  {
+   "code": "pseudonym",
+   "query": "개인정보보호위원회 처리방침 가명정보 처리 위반 과징금 과태료 의결",
+   "official": true,
+   "date": "2026-12-30"
+  }
+ ],
+ "stats": {
+  "seconds": 40.5,
+  "tasks": 1,
+  "retries": 0,
+  "calls": {
+   "search_law": 5,
+   "search_cases": 4,
+   "search_web": 3
+  },
+  "tavily": 3,
+  "blocked": 0,
+  "tokens_in": 32460,
+  "tokens_out": 4524
+ },
+ "model": "gpt-5.6-luna"
+}

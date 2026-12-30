@@ -1,0 +1,766 @@
+[
+ {
+  "id": "2026-209-182",
+  "date": "2026-05-13",
+  "respondent": "씨제이올리브네트웍스 주식회사",
+  "sector": "청년 인턴십 프로그램",
+  "issues": [
+   "no_policy"
+  ],
+  "violation": true,
+  "facts": "2022년부터 인턴십 지원자의 개인정보를 처리하면서 2026년 2월 20일 이전까지 처리방침을 정하지 않았다.",
+  "articles": [
+   "법 제30조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 1800000,
+    "scope": "이 위반만"
+   }
+  ],
+  "order": "",
+  "quote": "2026년 2월 20일 이전까지 보호법에서 정하는 개인정보 처리방침을 수립하지 않은 행위는 보호법 제30조제1항 위반에 해당한다",
+  "note": "1회 위반 기준금액 200만 원에서 가중과 감경을 거친 금액이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10559&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-209-183",
+  "date": "2026-05-13",
+  "respondent": "루나데이즈",
+  "sector": "크리에이터와 팬 소통 사이트",
+  "issues": [
+   "no_policy"
+  ],
+  "violation": true,
+  "facts": "2025년 3월부터 사이트를 운영하면서 처리방침을 정하지 않았다. 소상공인이고 수집 건수가 21건이며 시정을 마친 점이 고려됐다.",
+  "articles": [
+   "법 제30조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료 면제",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "경고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "실제 수집된 개인정보 건수가 21건으로 극히 적은 점",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10557&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-015-225",
+  "date": "2025-07-09",
+  "respondent": "더치트㈜",
+  "sector": "온라인 사기 피해 조회 서비스",
+  "issues": [
+   "fields",
+   "purpose"
+  ],
+  "violation": true,
+  "facts": "공개한 처리방침에 비회원의 개인정보 수집에 관한 사항이 빠져 있었다.",
+  "articles": [
+   "법 제30조제1항",
+   "법 제22조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 4800000,
+    "scope": "다른 위반의 금액"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "공표명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "처리방침을 법정 고지 항목을 포함하도록 개선해 공개할 것",
+  "quote": "비회원의 개인정보 수집에 관한 사항이 누락되어 있으며",
+  "note": "과태료는 동의를 받는 방법(제22조제1항) 위반에 대한 것이다. 처리방침 누락에는 시정명령이 내려졌다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10517&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-011-032",
+  "date": "2025-05-14",
+  "respondent": "비공개",
+  "sector": "비영리 단체",
+  "issues": [
+   "not_public",
+   "purpose"
+  ],
+  "violation": true,
+  "facts": "서명과 약정에 참여하는 비회원에게 처리방침을 공개하지 않았고, 모금 약정과 서명에 대한 내용이 처리 목적에 구체적으로 없었다.",
+  "articles": [
+   "법 제30조제2항",
+   "시행령 제31조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "처리방침을 홈페이지에 지속적으로 게재할 것",
+  "quote": "피심인이 정보주체가 쉽게 확인할 수 있도록 개인정보 처리방침을 인터넷 홈페이지에 지속적으로 게재하지 않은 행위는",
+  "note": "안전조치의무(제29조) 위반도 함께 다뤘다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=9833&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-011-033",
+  "date": "2025-05-14",
+  "respondent": "비공개",
+  "sector": "비영리 단체",
+  "issues": [
+   "no_policy",
+   "purpose",
+   "fields",
+   "third_party"
+  ],
+  "violation": true,
+  "facts": "처리방침을 정해 공개하지 않았다. 시정을 마친 점 등을 고려해 과태료는 부과하지 않았다.",
+  "articles": [
+   "법 제30조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "처리 목적, 처리하는 항목, 제3자 제공에 관한 사항 등을 처리방침에 공개할 것",
+  "quote": "개인정보의 처리목적, 처리하는 개인정보 항목, 제3자 제공에 관한 사항 등을 개인정보 처리방침에 공개할 것",
+  "note": "동의 방법(제22조제5항)과 안전조치의무(제29조) 위반도 함께 다뤘다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=9829&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2023-224-525",
+  "date": "2023-12-27",
+  "respondent": "비공개",
+  "sector": "공공기관",
+  "issues": [
+   "no_policy",
+   "purpose",
+   "retention",
+   "third_party",
+   "outsourcing",
+   "rights",
+   "contact"
+  ],
+  "violation": true,
+  "facts": "처리 목적, 보유기간, 제3자 제공, 위탁, 권리 행사 방법, 보호책임자 등이 포함된 처리방침을 정하지 않았다.",
+  "articles": [
+   "舊 법 제30조제1항",
+   "舊 법 제15조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 4000000,
+    "scope": "다른 위반과 합계"
+   },
+   {
+    "type": "결과 공표",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "개인정보 보호책임자의 성명 등이 포함된 개인정보처리방침을 정하지 않은 행위는",
+  "note": "동의받을 때 알릴 사항(제15조제2항) 위반과 합친 금액이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=6423&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-015-226",
+  "date": "2025-07-09",
+  "respondent": "토스인컴㈜",
+  "sector": "세금 환급 서비스",
+  "issues": [
+   "retention"
+  ],
+  "violation": false,
+  "facts": "보유기간의 근거로 법률명과 기간은 적었지만 구체적인 조항은 적지 않았다. 위반으로 보기 어렵다고 판단하면서 개선을 권고했다.",
+  "articles": [
+   "법 제30조제1항",
+   "법 제61조"
+  ],
+  "sanctions": [
+   {
+    "type": "개선권고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "처리 및 보유기간에 구체적인 법률 조항을 기재할 것",
+  "quote": "관련 법령에 따라 보관하는 정보를 법률명과 보유기간은 기재하고 있으나 구체적인 법령 조항은 미기재하고 있다",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10525&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-015-227",
+  "date": "2025-07-09",
+  "respondent": "지엔터프라이즈㈜",
+  "sector": "세금 환급 서비스",
+  "issues": [
+   "retention"
+  ],
+  "violation": false,
+  "facts": "보유기간의 근거로 법률명과 기간은 적었지만 구체적인 조항은 적지 않았다. 위반으로 보기 어렵다고 판단하면서 개선을 권고했다.",
+  "articles": [
+   "법 제30조제1항",
+   "법 제61조"
+  ],
+  "sanctions": [
+   {
+    "type": "개선권고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "처리 및 보유기간에 구체적인 법률 조항을 기재할 것",
+  "quote": "관련 법령에 따라 보관하는 정보를 법률명과 보유기간은 기재하고 있으나 구체적인 법령 조항은 미기재하고 있다",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10523&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-206-094",
+  "date": "2026-03-25",
+  "respondent": "넷플릭스서비시스코리아(유)",
+  "sector": "동영상 구독 서비스",
+  "issues": [
+   "readability",
+   "retention"
+  ],
+  "violation": false,
+  "facts": "법정 사항은 공개하고 있어 위반으로 보기 어렵지만, 번역으로 어색한 표현과 법정 용어와 다른 표현을 고치도록 권고했다.",
+  "articles": [
+   "법 제30조제1항",
+   "법 제61조"
+  ],
+  "sanctions": [
+   {
+    "type": "개선권고",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "경고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "쉽게 이해할 수 있는 용어와 문장으로 바꾸고 '제3자 제공', '처리·위탁' 등 법적 용어로 표현할 것",
+  "quote": "피심인의 개인정보 처리방침은 보호법 위반으로 보기 어렵다",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10545&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-201-22",
+  "date": "2025-01-08",
+  "respondent": "인천관광공사",
+  "sector": "공공기관",
+  "issues": [
+   "retention",
+   "destruction"
+  ],
+  "violation": false,
+  "facts": "퇴직자 개인정보의 보유 항목과 기간 기준을 정비해 처리방침에 공개하도록 권고했다.",
+  "articles": [
+   "법 제61조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "개선권고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "퇴직자의 보유 항목과 보유 기간 기준을 처리방침에 작성·공개할 것",
+  "quote": "피심인이 개인정보 수집ㆍ보유 등 처리 과정에서 보호법을 위반한 사실은 없으나",
+  "note": "보호법을 위반한 사실은 없다고 판단하면서 개선을 권고한 사례이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=9531&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-217-386",
+  "date": "2026-09-09",
+  "respondent": "㈜비에스한양",
+  "sector": "건설·부동산",
+  "issues": [
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "위탁하는 업무의 내용과 수탁자를 법령이 정한 방법으로 공개하지 않았다.",
+  "articles": [
+   "법 제26조제2항",
+   "법 제26조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 2400000,
+    "scope": "다른 위반과 합계"
+   }
+  ],
+  "order": "",
+  "quote": "보호법 제26조제1항 및 제2항 위반행위에 대해 기준금액에서 가중ㆍ감경을 거쳐 각각 120만 원의 과태료를 부과한다",
+  "note": "이 가운데 수탁자 미공개(제26조제2항)는 120만 원이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=11217&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-212-244",
+  "date": "2026-06-24",
+  "respondent": "롯데손해보험(주)",
+  "sector": "보험",
+  "issues": [
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "5년 동안 수탁사 103곳 가운데 18곳이 처리방침 등에서 빠졌다. 단순 실수이고 시정을 마친 점이 고려됐다.",
+  "articles": [
+   "법 제26조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료 면제",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "경고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "수탁사 중 일부(5년 간 103개사 중 18개사)가 고의가 아닌 단순 실수로 개인정보 처리방침 등에 누락된 점",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10577&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-010-066",
+  "date": "2026-05-27",
+  "respondent": "행정안전부",
+  "sector": "중앙행정기관",
+  "issues": [
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "처리방침에 위탁 사실을 공개하면서 개발 수탁사 3곳 중 1곳을 약 7개월 동안 빠뜨렸다.",
+  "articles": [
+   "법 제26조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과징금",
+    "amount": 273000000,
+    "scope": "다른 위반의 금액"
+   },
+   {
+    "type": "과태료",
+    "amount": 3000000,
+    "scope": "다른 위반과 합계"
+   },
+   {
+    "type": "공표명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "행위는 보호법 제26조제2항을 위반한 것이다",
+  "note": "과징금은 개인정보 유출 사고에 대한 것이다. 과태료는 유출 통지 지연(제34조제1항)과 합친 금액이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10797&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-221-428",
+  "date": "2025-11-20",
+  "respondent": "광주도시관리공사",
+  "sector": "지방공기업",
+  "issues": [
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "개인정보 처리 업무를 위탁하면서 위탁 업무의 내용과 수탁자를 공개하지 않았다.",
+  "articles": [
+   "법 제26조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 600000,
+    "scope": "이 위반만"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "결과 공표",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "보호법 제26조제2항 위반 행위에 대하여 기준금액에서 가중ㆍ감경을 거쳐 총 60만 원의 과태료를 부과한다",
+  "note": "시정명령은 수탁업체 관리·감독(제26조제4항)에 대한 것이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10173&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2023-010-106",
+  "date": "2023-06-14",
+  "respondent": "비공개",
+  "sector": "비공개",
+  "issues": [
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "위탁 계약 문서와 수탁자 공개 의무를 지키지 않았다.",
+  "articles": [
+   "법 제26조제1항",
+   "법 제26조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 2000000,
+    "scope": "다른 위반과 합계"
+   }
+  ],
+  "order": "",
+  "quote": "보호법 제26조제1항ㆍ제2항 위반행위에 대해 기준금액에서 가중ㆍ감경을 거쳐 총 200만 원의 과태료를 부과한다",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=5219&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2022-007-046",
+  "date": "2022-04-27",
+  "respondent": "인천공항 출입국ㆍ외국인청",
+  "sector": "공공기관",
+  "issues": [
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "인공지능 개발 참여기업과 개인정보 처리 위탁계약을 맺으면서 위탁 사실을 공개하지 않았다.",
+  "articles": [
+   "법 제26조제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 1000000,
+    "scope": "이 위반만"
+   }
+  ],
+  "order": "",
+  "quote": "법무부 소속기관인 인천공항 출입국ㆍ외국인청에 과태료를 부과한다",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=1461&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2025-203-65",
+  "date": "2025-02-12",
+  "respondent": "㈜케이티",
+  "sector": "통신",
+  "issues": [
+   "overseas"
+  ],
+  "violation": true,
+  "facts": "이용자의 개인정보를 국외로 처리위탁하면서 법정 고지 사항을 처리방침 등에 공개하거나 알리지 않았다.",
+  "articles": [
+   "舊 법 제39조의12제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 2400000,
+    "scope": "이 위반만"
+   },
+   {
+    "type": "결과 공표",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "법정 고지 항목을 개인정보 처리방침 등을 통해 공개하거나 이용자에게 알리지 않은 행위는",
+  "note": "옛 법에 따른 금액이다. 지금은 제28조의8이 적용된다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10499&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2024-016-234",
+  "date": "2024-09-25",
+  "respondent": "비공개",
+  "sector": "생체정보 기반 서비스",
+  "issues": [
+   "overseas"
+  ],
+  "violation": true,
+  "facts": "생체정보 등을 국외로 처리위탁·보관하면서 법정 고지 사항을 처리방침에 공개하거나 알리지 않았다.",
+  "articles": [
+   "법 제28조의8제1항",
+   "법 제23조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과징금",
+    "amount": 725000000,
+    "scope": "다른 위반과 합계"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "개선권고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "제28조의8제2항 각 호의 사항을 구체적으로 처리방침에 공개하거나 알릴 것",
+  "quote": "이용자에게 알리지 않고 이용자의 개인정보를 국외로 이전한 행위는 보호법 제28조의8제1항 위반에",
+  "note": "과징금은 민감정보 처리(제23조제1항)와 국외 이전(제28조의8제1항)에 대한 금액을 합친 것이다. 각각의 금액은 공개본에서 가려져 있다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=7459&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2024-016-235",
+  "date": "2024-09-25",
+  "respondent": "비공개",
+  "sector": "가상자산 지갑 앱",
+  "issues": [
+   "overseas"
+  ],
+  "violation": true,
+  "facts": "앱에서 모은 개인정보를 국외로 처리위탁·보관하면서 법정 고지 사항을 처리방침에 공개하거나 알리지 않았다.",
+  "articles": [
+   "법 제28조의8제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과징금",
+    "amount": 379000000,
+    "scope": "이 위반만"
+   },
+   {
+    "type": "개선권고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "제28조의8제2항 각 호의 사항을 구체적으로 처리방침에 공개하거나 알릴 것",
+  "quote": "보호법 제28조의8(개인정보의 국외 이전)제1항 위반행위에 대해 같은 법 제64조의2제1항제7호",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=7463&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2021-013-101",
+  "date": "2021-08-25",
+  "respondent": "Facebook Incorporation",
+  "sector": "소셜 네트워크",
+  "issues": [
+   "overseas",
+   "outsourcing"
+  ],
+  "violation": true,
+  "facts": "위탁 업무의 내용과 수탁자를 공개하지 않았고, 국외 이전의 법정 고지 사항을 처리방침에 공개하거나 알리지 않았다.",
+  "articles": [
+   "舊 법 제26조제2항",
+   "舊 법 제39조의12제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과징금",
+    "amount": 4483000000,
+    "scope": "다른 위반의 금액"
+   },
+   {
+    "type": "과태료",
+    "amount": 20000000,
+    "scope": "다른 위반과 합계"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "위탁업무의 내용과 수탁자를 공개하지 않은 위반행위에 대해 Facebook Inc.에게 200만원의 과태료를 부과한다",
+  "note": "과태료 2,000만 원 가운데 수탁자 미공개는 200만 원, 국외 이전 미공개는 400만 원이다. 과징금은 얼굴인식 정보 등 동의 없는 수집에 대한 것이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=2223&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2021-013-103",
+  "date": "2021-08-25",
+  "respondent": "비공개",
+  "sector": "동영상 구독 서비스",
+  "issues": [
+   "overseas"
+  ],
+  "violation": true,
+  "facts": "국외로 이전한다는 사실만 적고 법정 고지 사항을 처리방침에 모두 공개하지 않았다.",
+  "articles": [
+   "舊 법 제39조의12제2항"
+  ],
+  "sanctions": [
+   {
+    "type": "과징금",
+    "amount": 224000000,
+    "scope": "다른 위반의 금액"
+   },
+   {
+    "type": "과태료",
+    "amount": 3200000,
+    "scope": "이 위반만"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "",
+  "quote": "국외 이전 사실 자체만 기재하고 법정 고지사항을 알리지 않았으며",
+  "note": "과징금은 동의 없는 수집에 대한 것이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=2221&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-007-052",
+  "date": "2026-04-22",
+  "respondent": "듀오정보 주식회사",
+  "sector": "결혼정보 서비스",
+  "issues": [
+   "destruction",
+   "retention"
+  ],
+  "violation": true,
+  "facts": "처리방침에 적은 보유기간(5년)이 지난 회원 정보 298,566건을 파기하지 않았다.",
+  "articles": [
+   "법 제21조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과징금",
+    "amount": 1197000000,
+    "scope": "다른 위반의 금액"
+   },
+   {
+    "type": "과태료",
+    "amount": 13200000,
+    "scope": "다른 위반과 합계"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "공표명령",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "보유기간과 처리목적 달성 기준을 명확히 하고 파기 지침을 수립·운영할 것",
+  "quote": "피심인은 개인정보 처리방침에 기재된 보유기간(5년)이 경과된 건의 정회원 정보를 파기하지 않았다",
+  "note": "처리방침에 적은 기간과 실제 운영이 달랐던 사례이다. 과징금은 주민등록번호 처리와 안전조치 위반에 대한 것이고, 과태료는 유출 통지·신고 위반과 합친 금액이다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10697&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-217-388",
+  "date": "2026-09-09",
+  "respondent": "㈜좋은책신사고",
+  "sector": "교육 출판",
+  "issues": [
+   "destruction"
+  ],
+  "violation": true,
+  "facts": "법령에 따른 보존 근거 없이 퇴직자의 개인정보를 파기하지 않고 보관했다.",
+  "articles": [
+   "법 제21조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 10200000,
+    "scope": "이 위반만"
+   },
+   {
+    "type": "시정명령",
+    "amount": null,
+    "scope": ""
+   },
+   {
+    "type": "경고",
+    "amount": null,
+    "scope": ""
+   }
+  ],
+  "order": "보존할 필요가 없어진 퇴직자의 개인정보를 파기할 것",
+  "quote": "피심인의 보호법 제21조제1항 위반행위에 대해 1,020만 원의 과태료를 부과한다",
+  "note": "최근 3년 안에 같은 위반으로 처분받은 적이 있어 2회 위반 기준금액이 적용됐다.",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=11067&mode=8",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "2026-213-271",
+  "date": "2026-07-08",
+  "respondent": "마스턴투자운용 주식회사",
+  "sector": "자산운용",
+  "issues": [
+   "destruction"
+  ],
+  "violation": true,
+  "facts": "불필요하게 된 개인정보를 파기하지 않았다.",
+  "articles": [
+   "법 제21조제1항"
+  ],
+  "sanctions": [
+   {
+    "type": "과태료",
+    "amount": 3600000,
+    "scope": "이 위반만"
+   }
+  ],
+  "order": "",
+  "quote": "개인정보 파기 등 필요한 조치를 하지 않은 피심인의 행위는 보호법 제21조제1항 위반에 해당된다",
+  "note": "",
+  "url": "https://www.law.go.kr/LSW/ppcInfoP.do?ppcSeq=10729&mode=8",
+  "checked": "2026-12-30"
+ }
+]

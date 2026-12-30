@@ -1,0 +1,109 @@
+[
+ {
+  "issues": [
+   "no_policy",
+   "not_public"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-4",
+  "clause": "8.",
+  "limit": "1천만원 이하",
+  "when": "처리방침을 정하지 않거나 공개하지 않은 경우",
+  "first_offence": {
+   "amount": 2000000,
+   "case": "2026-209-182",
+   "quote": "1회 위반에 해당하는 과태료인 200만 원을 기준금액으로 적용한다"
+  }
+ },
+ {
+  "issues": [
+   "purpose",
+   "fields",
+   "retention",
+   "destruction",
+   "rights",
+   "contact",
+   "security",
+   "third_party",
+   "pseudonym",
+   "cookies",
+   "overseas_direct"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-4",
+  "clause": "8.",
+  "limit": "1천만원 이하",
+  "when": "처리방침을 정하지 않거나 공개하지 않은 경우. 일부 항목이 빠진 것만으로 과태료가 정해지지는 않으며, 시정명령에 그친 사례가 있다",
+  "first_offence": null
+ },
+ {
+  "issues": [
+   "outsourcing"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-4",
+  "clause": "5.",
+  "limit": "1천만원 이하",
+  "when": "위탁하는 업무의 내용과 수탁자를 공개하지 않은 경우",
+  "first_offence": {
+   "amount": 2000000,
+   "case": "2026-010-066",
+   "quote": "1회 위반에 해당하는 과태료인 600만 원 및 200만 원을 기준금액으로 각각 적용한다"
+  }
+ },
+ {
+  "issues": [
+   "destruction"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-2",
+  "clause": "4.",
+  "limit": "3천만원 이하",
+  "when": "실제로 파기하지 않은 경우. 문서에 파기 방법이 없는 것과는 다르다",
+  "first_offence": null
+ },
+ {
+  "issues": [
+   "sensitive"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-2",
+  "clause": "6.",
+  "limit": "3천만원 이하",
+  "when": "민감정보의 공개 가능성과 비공개 선택 방법을 알리지 않은 경우",
+  "first_offence": null
+ },
+ {
+  "issues": [
+   "overseas"
+  ],
+  "type": "과징금",
+  "law": "LAW-64_2-1",
+  "clause": "7.",
+  "limit": "전체 매출액의 100분의 3을 초과하지 아니하는 범위",
+  "when": "적법한 근거 없이 국외로 이전한 경우. 매출액이 없거나 산정이 곤란하면 20억원까지",
+  "first_offence": null
+ },
+ {
+  "issues": [
+   "domestic_agent"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-4",
+  "clause": "9의2.",
+  "limit": "1천만원 이하",
+  "when": "국내대리인을 지정하고도 처리방침에 정보를 넣지 않은 경우",
+  "first_offence": null
+ },
+ {
+  "issues": [
+   "domestic_agent"
+  ],
+  "type": "과태료",
+  "law": "LAW-75-3",
+  "clause": "2.",
+  "limit": "2천만원 이하",
+  "when": "지정 대상인데 국내대리인을 지정하지 않은 경우",
+  "first_offence": null
+ }
+]
