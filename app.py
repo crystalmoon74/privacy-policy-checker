@@ -45,7 +45,7 @@ CSS = """<style>
 .st-key-hero .head{color:#fff;text-align:center}
 .st-key-hero h1{font-size:clamp(2rem,5.2vw,3.6rem);font-weight:750;letter-spacing:-.035em;line-height:1.12;margin:0;padding:0;color:#fff;text-wrap:balance}
 .st-key-hero .head p{font-size:1.08rem;margin:.8rem 0 .4rem;color:#fff}
-.st-key-hero mark{background:var(--pop);color:var(--ink);border-radius:.22em;padding:0 .16em}
+.st-key-hero mark{background:var(--pop);color:var(--ink);border-radius:.22em;padding:0 .16em;display:inline-block;line-height:1.2;margin-right:.06em;transform:rotate(-4deg)}
 .st-key-panel{background:light-dark(#fff,#0e1712);border-radius:28px;padding:1.3rem clamp(1rem,3vw,1.7rem);max-width:820px;margin:0 auto}
 .st-key-panel textarea,.st-key-panel [data-baseweb=textarea]{border-radius:18px!important}
 [data-testid=stButtonGroup] [role=radio][aria-checked=true]{background:var(--pt)!important;border-color:var(--pt)!important}
@@ -254,7 +254,7 @@ def show(out: dict) -> None:
 html(CSS)
 html('<div class="brand">개인정보처리방침 <b>점검팀</b></div>')
 with st.container(key="hero"):
-    html('<div class="head"><h1>개인정보처리방침의<br><span style="white-space:nowrap"><mark>빠진 곳</mark>을</span> 찾아드려요</h1><p>개인정보 보호법과 실제 제재 사례를 바탕으로 AI 에이전트 팀이 점검합니다.</p></div>')
+    html('<div class="head"><h1>개인정보처리방침에서<br><span style="white-space:nowrap"><mark>놓친 곳</mark>을</span> 찾아드려요!</h1><p>개인정보 보호법과 실제 제재 사례를 바탕으로 AI 에이전트 팀이 점검합니다.</p></div>')
     with st.container(key="panel"):
         st.session_state.setdefault("way", "붙여넣기")
         st.session_state.setdefault("ai", "모름")
