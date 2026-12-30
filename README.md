@@ -1,4 +1,4 @@
-# 개인정보 처리방침 점검팀
+# 개인정보처리방침 점검팀
 
 **공개 주소:** https://crystalmoon74-privacy-policy-checker-app-jrjevo.streamlit.app
 
@@ -19,6 +19,7 @@ python -m streamlit run app.py
 
 | 파일 | 내용 |
 |---|---|
+| [REPORT.md](REPORT.md) | 과제 보고서: 구조, 비교, 판단, 화면 |
 | [PRD.md](PRD.md) | 기획, 분업, 점검 항목, 화면 |
 | [PROGRAMS.md](PROGRAMS.md) | 프로그램 목록과 실행 방법 |
 | [INPUTS.md](INPUTS.md) | 비교용 입력, 사람이 나눈 분업, 정답표 |
