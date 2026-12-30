@@ -5,6 +5,7 @@
 import copy
 import io
 import json
+import re
 import sys
 import time
 import traceback
@@ -603,6 +604,18 @@ def test_readable():
     assert p == {"reason": "1번은 2번과 다르고 3번은 S9이다. AWS1", "quotes": ["S1"]}
     law = {"doc": "\n".join(f"제{i}조 (가)\n내용" for i in range(1, 5)), "result": {"summary": "S0은 S1을 본다"}}
     assert view.readable(law)["result"]["summary"] == "제1조는 제2조를 본다"
+
+
+def test_name():
+    """화면의 이름은 '개인정보처리방침'으로 통일하고, 인용문은 원문 그대로 둔다."""
+    saved = json.loads((DATA.parent / "output" / "compare2" / "team-mall-2.json").read_text(encoding="utf-8"))
+    out = view.readable({**saved, "consent": json.loads((DATA.parent / "output" / "consent" / "mall.json").read_text(encoding="utf-8"))})
+    for old, new in zip(saved["result"]["problems"], out["result"]["problems"]):
+        assert old["quotes"] == new["quotes"] and old["basis"] == new["basis"]
+        assert not re.search("(?<!개인정보)처리방침", new["title"] + new["reason"] + new["fix"])
+    assert view.named("처리방침과 개인정보 처리방침") == "개인정보처리방침과 개인정보처리방침"
+    screen = re.sub("<blockquote>.*?</blockquote>", "", view.consent_html(out["consent"])).split("근거 조문")[0]
+    assert "개인정보처리방침과 다름" in screen and not re.search("(?<!개인정보)처리방침", screen)
 
 
 def test_progress():

@@ -46,6 +46,11 @@ PART = re.compile(r"(?<![A-Za-z0-9])S(\d{1,2})(?!\d)(?:(으로|로|은|는|이|�
 JOSA = [("은", "는"), ("이", "가"), ("을", "를"), ("과", "와"), ("으로", "로")]   # (받침 있음, 받침 없음)
 
 
+def named(text: str) -> str:
+    """화면에서는 '처리방침'을 모두 '개인정보처리방침'으로 부른다. 인용문과 법 조문에는 쓰지 않는다."""
+    return re.sub(r"(?:개인정보\s?)?처리\s?방침", "개인정보처리방침", text)
+
+
 def readable(out: dict) -> dict:
     """모델의 글에 남은 S1 같은 내부 번호를 '제1조', '1번'처럼 문서에서 볼 수 있는 이름으로 바꾼다."""
     names = {}
@@ -63,11 +68,16 @@ def readable(out: dict) -> dict:
 
     def walk(x, key=""):
         if isinstance(x, dict):
-            return {k: walk(v, k) for k, v in x.items()}
+            web = "evidence" in x and "url" in x   # 웹에서 찾은 글의 제목은 바꾸지 않는다
+            return {k: v if web and k == "title" else walk(v, k) for k, v in x.items()}
         if isinstance(x, list):
             return [walk(v, key) for v in x]
-        return PART.sub(one, x) if isinstance(x, str) and key in ("title", "reason", "fix", "brief", "summary", "sections", "problems") else x
-    return {**out, **{k: walk(out[k], k) for k in ("result", "plan", "drafts", "log") if k in out}}
+        if not isinstance(x, str):
+            return x
+        if key in ("title", "reason", "fix", "brief", "summary", "sections", "problems"):
+            return named(PART.sub(one, x))
+        return named(x) if key in ("similar", "different", "facts", "note", "when", "name") else x
+    return {**out, **{k: walk(out[k], k) for k in ("result", "plan", "drafts", "log", "consent") if k in out}}
 
 
 def is_ai(card: dict) -> bool:
@@ -119,14 +129,14 @@ def card_html(c: dict, n: int) -> str:
     quotes = "".join(f"<blockquote>{e(q)}</blockquote>" for q in c["quotes"])
     names = " · ".join(e(NAMES[x]["name"]) for x in c["codes"])
     out = [f'<article class="card"><div class="tags">{kind}{top}</div><h3>{n}. {e(c["title"])}</h3><p class="items">{names}</p>',
-           quotes and f'<h4>처리방침의 문장</h4>{quotes}', f'<h4>왜 문제인가요</h4>{lines(c["reason"])}',
+           quotes and f'<h4>개인정보처리방침의 문장</h4>{quotes}', f'<h4>왜 문제인가요</h4>{lines(c["reason"])}',
            f'<h4>이렇게 고쳐 보세요</h4><div class="fix">{lines(c["fix"])}</div>']
     if c["basis"]:
         body = "".join(f'<p><b>{link(LAWS[b]["url"], LAWS[b]["label"])}</b></p><p class="law">{e(LAWS[b]["text"])}</p>' for b in c["basis"])
         out.append(fold(f'근거 조문 {len(c["basis"])}개', body))
     guides = [g for x in c["codes"] if x in AI_ITEMS for g in AI_ITEMS[x]["guide"]]
     if guides:
-        body = "".join(f'<li>{e(GUIDE[g]["summary"])} <small>({e(GUIDE[g]["page"])}쪽)</small></li>' for g in dict.fromkeys(guides))
+        body = "".join(f'<li>{e(named(GUIDE[g]["summary"]))} <small>({e(GUIDE[g]["page"])}쪽)</small></li>' for g in dict.fromkeys(guides))
         out.append(fold("에이전틱 AI 안내서의 내용", f"<ul>{body}</ul>"))
     if c["cases"]:
         out.append(fold(f'비슷한 제재 사례 {len(c["cases"])}건', "".join(case_html(x) for x in c["cases"])))
@@ -160,7 +170,7 @@ def rest_html(result: dict) -> str:
         out += fold(f'충족한 항목 {len({f["code"] for f in result["passed"]})}개', f'<ul>{names(result["passed"])}</ul>')
     if result["not_applied"]:
         out += fold(f'해당하지 않는 것으로 본 항목 {len({f["code"] for f in result["not_applied"]})}개',
-                    f'<p>실제로 하고 있다면 처리방침에 더해야 합니다.</p><ul>{names(result["not_applied"])}</ul>')
+                    f'<p>실제로 하고 있다면 개인정보처리방침에 더해야 합니다.</p><ul>{names(result["not_applied"])}</ul>')
     return out
 
 
@@ -171,7 +181,7 @@ def consent_tip(result: dict) -> str:
         return ""
     body = "".join(f"<li>{n}</li>" for n, _ in CONSENT.values())
     return fold("참고: 제3자 제공 동의를 받는 창에서 따로 확인할 다섯 가지",
-                f'<p>처리방침이 아니라 <b>동의를 받을 때</b> 알려야 하는 내용이라 점검하지 않았습니다. 위의 "동의 창 문구도 점검하기"에 문구를 넣으면 함께 점검합니다.</p><ol>{body}</ol>'
+                f'<p>개인정보처리방침이 아니라 <b>동의를 받을 때</b> 알려야 하는 내용이라 점검하지 않았습니다. 위의 "동의 창 문구도 점검하기"에 문구를 넣으면 함께 점검합니다.</p><ol>{body}</ol>'
                 f'<p><small>{link(LAWS["LAW-17-2"]["url"], LAWS["LAW-17-2"]["label"])}</small></p>')
 
 
@@ -188,7 +198,7 @@ def consent_html(c: dict) -> str:
                  + (f'<div class="fix">{lines(i["fix"])}</div>' if i["verdict"] != "충족" else "") + "</li>")
     rows += "".join(f'<li><span class="tag line">점검하지 못함</span> <b>{CONSENT[x][0]}</b><p>직접 확인해 주세요.</p></li>' for x in c["unchecked"])
     for x in c["conflicts"]:
-        rows += (f'<li><span class="tag v">↔ 처리방침과 다름</span> <b>{e(x["title"])}</b>{quote(x["consent_quote"], "동의 창")}{quote(x["policy_quote"], "처리방침")}'
+        rows += (f'<li><span class="tag v">↔ 개인정보처리방침과 다름</span> <b>{e(x["title"])}</b>{quote(x["consent_quote"], "동의 창")}{quote(x["policy_quote"], "개인정보처리방침")}'
                  f'<p>{e(x["reason"])}</p><div class="fix">{lines(x["fix"])}</div></li>')
     law = LAWS["LAW-17-2"]
     return (f'<article class="card"><ul class="five">{rows}</ul>'
@@ -278,10 +288,10 @@ def process_html(out: dict) -> str:
 def report(out: dict) -> str:
     r = out["result"]
     t = lambda s: re.sub(r"([\\`*_\[\]<>#|])", r"\\\1", str(s))
-    md = ["# 개인정보 처리방침 점검 결과", "", f"> {NOTICE}", "", t(r["summary"]), ""]
+    md = ["# 개인정보처리방침 점검 결과", "", f"> {NOTICE}", "", t(r["summary"]), ""]
     for n, c in enumerate(r["problems"], 1):
         md += [f"## {n}. {t(c['title'])}", "", f"- 판정: {c['verdict']} / 우선순위: {c['priority']}"]
-        md += [f"- 처리방침의 문장: \"{t(q)}\"" for q in c["quotes"]]
+        md += [f"- 개인정보처리방침의 문장: \"{t(q)}\"" for q in c["quotes"]]
         md += [f"- 이유: {t(c['reason']).replace(chr(10), ' ')}", f"- 보완: {t(c['fix']).replace(chr(10), ' ')}"]
         md += [f"- 근거: {LAWS[b]['label']}" for b in c["basis"]]
         for x in c["cases"]:
@@ -296,7 +306,7 @@ def report(out: dict) -> str:
         md += ["## 제3자 제공 동의 창", ""]
         md += [f"- {CONSENT[i['code']][0]}: {i['verdict']}. {t(i['reason'])} {t(i['fix'])}".rstrip() for i in c["items"]]
         md += [f"- {CONSENT[x][0]}: 점검하지 못함" for x in c["unchecked"]]
-        md += [f"- 처리방침과 다름: {t(x['title'])}. 동의 창 \"{t(x['consent_quote'])}\" / 처리방침 \"{t(x['policy_quote'])}\". {t(x['fix'])}" for x in c["conflicts"]] + [""]
+        md += [f"- 개인정보처리방침과 다름: {t(x['title'])}. 동의 창 \"{t(x['consent_quote'])}\" / 개인정보처리방침 \"{t(x['policy_quote'])}\". {t(x['fix'])}" for x in c["conflicts"]] + [""]
     if r["unchecked"]:
         md += ["## 점검하지 못한 항목", ""] + [f"- {NAMES[c]['name']}" for c in r["unchecked"]] + [""]
     return "\n".join(md)

@@ -16,7 +16,7 @@ import streamlit as st
 ROOT = Path(__file__).parent
 MAX_PER_SESSION, MAX_PER_DAY = 3, 50
 
-st.set_page_config(page_title="처리방침 점검팀", page_icon=":material/fact_check:", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="개인정보처리방침 점검팀", page_icon=":material/fact_check:", layout="wide", initial_sidebar_state="collapsed")
 for name in ("OPENAI_API_KEY", "TAVILY_API_KEY"):
     try:
         os.environ.setdefault(name, st.secrets[name])
@@ -162,7 +162,7 @@ def read_input() -> str:
     if way == "파일":
         f = st.session_state.get("file")
         if not f:
-            raise PolicyError("처리방침 파일을 올려 주세요.")
+            raise PolicyError("개인정보처리방침 파일을 올려 주세요.")
         return from_file(f.name, f.getvalue())
     return from_link(st.session_state.get("url", "")) if way == "링크" else from_text(st.session_state.get("text", ""))
 
@@ -178,7 +178,7 @@ def start(place) -> None:
     """입력을 읽고 한도를 확인한 뒤 점검한다. 문제가 있으면 안내 문장만 남긴다."""
     st.session_state.update(out=None, error="")
     try:
-        with place, st.spinner("처리방침을 읽는 중입니다"):
+        with place, st.spinner("개인정보처리방침을 읽는 중입니다"):
             asked = read_consent()
             doc = read_input()
     except PolicyError as err:
@@ -222,10 +222,10 @@ def show(out: dict) -> None:
     how = "팀 점검" if out["mode"] == "team" else "빠른 점검"
     made = f"{out['saved']}는 가상 회사이며, 2026년 12월 30일에 미리 실행해 둔 결과입니다. 직접 실행하려면 위의 점검하기를 누르세요. " if out.get("saved") else ""
     html(f'<p class="small">{made}{how} · {len(out["doc"]):,}자 · {s["seconds"]:.0f}초. <b>{NOTICE}</b></p>')
-    st.download_button("결과 내려받기", report(out), "처리방침_점검결과.md", "text/markdown", icon=":material/download:", on_click="ignore")
+    st.download_button("결과 내려받기", report(out), "개인정보처리방침_점검결과.md", "text/markdown", icon=":material/download:", on_click="ignore")
     fix, ask, ai = split_cards(r["problems"])
     parts = [("고칠 곳", "", fix), ("AI 에이전트 점검", f'<a href="{GUIDE_URL}" target="_blank" rel="noopener">에이전틱 AI 개인정보 처리 안내서</a>(개인정보보호위원회, 2026.12.)와 법령을 바탕으로 봤습니다. '
-                              "접근 권한이나 실행 기록 같은 내부 운영은 처리방침으로 알 수 없어 점검하지 않았습니다.", ai),
+                              "접근 권한이나 실행 기록 같은 내부 운영은 개인정보처리방침으로 알 수 없어 점검하지 않았습니다.", ai),
                               ("확인할 곳", "문서만으로는 해당하는지 알 수 없는 내용입니다.", ask)]
     high = [any(c["priority"] == "높음" for c in p[2]) for p in parts]
     if high[1] and not high[0]:   # 우선순위가 높은 문제가 AI 쪽에만 있으면 먼저 보여 준다
@@ -239,7 +239,7 @@ def show(out: dict) -> None:
             html(card_html(c, n))
     c = out.get("consent")
     if c:
-        html(f'<h2 class="part">동의 창 점검 {consent_count(c)}</h2><p class="small">처리방침이 아니라 제3자 제공 동의를 받는 화면의 문구입니다. 위의 개수에는 넣지 않았습니다. '
+        html(f'<h2 class="part">동의 창 점검 {consent_count(c)}</h2><p class="small">개인정보처리방침이 아니라 제3자 제공 동의를 받는 화면의 문구입니다. 위의 개수에는 넣지 않았습니다. '
              '법 제75조에 이 고지만을 따로 정한 과태료 항목이 없어 금액은 붙이지 않았습니다.</p>')
         html(consent_html(c))
     html('<h2 class="part">나머지 항목</h2>')
@@ -252,28 +252,28 @@ def show(out: dict) -> None:
 
 
 html(CSS)
-html('<div class="brand">처리방침 <b>점검팀</b></div>')
+html('<div class="brand">개인정보처리방침 <b>점검팀</b></div>')
 with st.container(key="hero"):
-    html('<div class="head"><h1>처리방침의 <mark>빠진 곳</mark>을<br>찾아드려요</h1><p>개인정보 보호법과 실제 제재 사례를 바탕으로 AI 에이전트 팀이 점검합니다.</p></div>')
+    html('<div class="head"><h1>개인정보처리방침의 <mark>빠진 곳</mark>을<br>찾아드려요</h1><p>개인정보 보호법과 실제 제재 사례를 바탕으로 AI 에이전트 팀이 점검합니다.</p></div>')
     with st.container(key="panel"):
         st.session_state.setdefault("way", "붙여넣기")
         st.session_state.setdefault("ai", "모름")
         st.session_state.setdefault("mode", "자동")
         way = st.segmented_control("넣는 방법", ["붙여넣기", "파일", "링크"], key="way", label_visibility="collapsed", required=True)
         if way == "파일":
-            st.file_uploader("처리방침 파일(5MB까지)", type=list(FILES), key="file")
+            st.file_uploader("개인정보처리방침 파일(5MB까지)", type=list(FILES), key="file")
         elif way == "링크":
-            st.text_input("처리방침 링크", key="url", placeholder="https://회사주소/privacy")
+            st.text_input("개인정보처리방침 링크", key="url", placeholder="https://회사주소/privacy")
         else:
-            st.text_area("처리방침 본문", key="text", height=190, placeholder=f"처리방침 전체를 붙여넣어 주세요. {MAX_CHARS // 10000}만 자까지 점검할 수 있습니다.")
+            st.text_area("개인정보처리방침 본문", key="text", height=190, placeholder=f"개인정보처리방침 전체를 붙여넣어 주세요. {MAX_CHARS // 10000}만 자까지 점검할 수 있습니다.")
         left, right = st.columns(2)
         left.segmented_control("이 서비스는 AI 상담이나 AI 도우미를 쓰나요?", list(AI), key="ai", required=True,
-                               help="쓰는데 처리방침에 없으면 그것이 문제일 수 있습니다. 모르면 글에서 AI를 뜻하는 말을 찾아 정합니다.")
+                               help="쓰는데 개인정보처리방침에 없으면 그것이 문제일 수 있습니다. 모르면 글에서 AI를 뜻하는 말을 찾아 정합니다.")
         right.segmented_control("점검 방식", list(MODE), key="mode", required=True,
                                 help=f"자동은 {route.TEAM_FROM:,}자부터 팀 점검을 씁니다. 팀 점검은 여러 에이전트가 나눠 보고, 빠른 점검은 에이전트 하나가 봅니다.")
         with st.expander("동의 창 문구도 점검하기(선택)", expanded=bool(st.session_state.get("consent"))):
             st.text_area("제3자 제공 동의 창의 문구", key="consent", height=150, placeholder="가입이나 주문 화면에서 다른 회사에 정보를 제공하는 것에 동의를 받는 문구를 붙여넣어 주세요.",
-                         help="동의받을 때 알려야 할 다섯 가지가 있는지, 처리방침과 내용이 같은지 봅니다.")
+                         help="동의받을 때 알려야 할 다섯 가지가 있는지, 개인정보처리방침과 내용이 같은지 봅니다.")
         go = st.button("점검하기", type="primary", key="go", width="stretch")
         place = st.empty()   # 진행 상황과 안내는 누른 버튼 바로 아래에 보인다
         html('<p class="small">글은 점검을 위해 OpenAI로 보내며 이 사이트에는 저장하지 않습니다. 웹 검색(Tavily)에는 위반 유형만 보냅니다. 이용자 명단 같은 실제 개인정보는 넣지 마세요.</p>')
@@ -292,4 +292,4 @@ if st.session_state.get("out"):
     with result.container():
         show(st.session_state.out)
 html(f'<div class="foot small"><p>{NOTICE}</p><p>법령은 2026년 12월 30일에 확인한 시행본, 제재 사례는 같은 날 공식 결정문으로 확인한 24건입니다. '
-     "처리방침 글만 보므로 회사가 실제로 어떻게 운영하는지는 판단하지 않습니다.</p></div>")
+     "개인정보처리방침 글만 보므로 회사가 실제로 어떻게 운영하는지는 판단하지 않습니다.</p></div>")

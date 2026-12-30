@@ -46,13 +46,13 @@ def clean(text: str) -> str:
 def from_text(text: str) -> str:
     text = clean(text)
     if not text:
-        raise PolicyError("점검할 처리방침을 넣어 주세요.")
+        raise PolicyError("점검할 개인정보처리방침을 넣어 주세요.")
     if len(text) > MAX_CHARS:
         raise PolicyError(f"글이 {len(text):,}자입니다. {MAX_CHARS:,}자까지 점검할 수 있습니다.")
     if len(text) < MIN_CHARS:
-        raise PolicyError(f"글이 {len(text)}자로 너무 짧습니다. 처리방침 전체를 넣어 주세요.")
+        raise PolicyError(f"글이 {len(text)}자로 너무 짧습니다. 개인정보처리방침 전체를 넣어 주세요.")
     if not re.search(r"개인\s*정보", text):
-        raise PolicyError("'개인정보'라는 말이 없습니다. 한국어로 된 개인정보 처리방침인지 확인해 주세요.")
+        raise PolicyError("'개인정보'라는 말이 없습니다. 한국어로 된 개인정보처리방침인지 확인해 주세요.")
     return text
 
 
@@ -237,7 +237,7 @@ def fetch(url: str, end: float) -> tuple:
 def from_link(url: str, get=fetch) -> str:
     url, end = url.strip(), time.time() + TOTAL
     if not url:
-        raise PolicyError("처리방침이 있는 링크를 넣어 주세요.")
+        raise PolicyError("개인정보처리방침이 있는 링크를 넣어 주세요.")
     if "://" not in url:
         url = "https://" + url
     try:
@@ -261,5 +261,5 @@ def from_link(url: str, get=fetch) -> str:
     text = decode(body, charset.group(1) if charset else "")
     text = clean(text) if "text/plain" in kind else html_text(text)
     if len(text) < MIN_CHARS or not re.search(r"개인\s*정보", text):
-        raise PolicyError(f"이 페이지에서 처리방침 본문을 찾지 못했습니다. 화면을 나중에 그리는 페이지일 수 있습니다. {PASTE}")
+        raise PolicyError(f"이 페이지에서 개인정보처리방침 본문을 찾지 못했습니다. 화면을 나중에 그리는 페이지일 수 있습니다. {PASTE}")
     return from_text(text)
