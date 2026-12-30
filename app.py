@@ -254,7 +254,7 @@ def show(out: dict) -> None:
 html(CSS)
 html('<div class="brand">개인정보처리방침 <b>점검팀</b></div>')
 with st.container(key="hero"):
-    html('<div class="head"><h1>개인정보처리방침의 <mark>빠진 곳</mark>을<br>찾아드려요</h1><p>개인정보 보호법과 실제 제재 사례를 바탕으로 AI 에이전트 팀이 점검합니다.</p></div>')
+    html('<div class="head"><h1>개인정보처리방침의<br><span style="white-space:nowrap"><mark>빠진 곳</mark>을</span> 찾아드려요</h1><p>개인정보 보호법과 실제 제재 사례를 바탕으로 AI 에이전트 팀이 점검합니다.</p></div>')
     with st.container(key="panel"):
         st.session_state.setdefault("way", "붙여넣기")
         st.session_state.setdefault("ai", "모름")
