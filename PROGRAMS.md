@@ -1,6 +1,6 @@
 # 프로그램 목록과 사용 목적
 
-2026년 12월 30일 기준으로 1~5단계(자료, 비교용 입력, 에이전트 팀, 비교, 화면)의 프로그램 17개를 만들었다. 공개 주소는 https://crystalmoon74-privacy-policy-checker-app-jrjevo.streamlit.app 이다. GitHub에 올리면 앱이 코드를 받아 가지만, `app.py`가 아닌 파일을 고쳤으면 Streamlit의 Manage app에서 **Reboot app**을 눌러야 반영된다.
+2026년 12월 30일 기준으로 1~5단계(자료, 비교용 입력, 에이전트 팀, 비교, 화면)의 프로그램 17개를 만들었다. 공개 주소는 https://crystalmoon74-privacy-policy-checker-app-jrjevo.streamlit.app 이다. GitHub에 올리면 앱이 코드를 받아 가지만 바로 반영되지는 않는다. Streamlit의 Manage app에서 **Reboot app**을 눌러야 반영된다.
 
 | 프로그램 | 사용 목적 | 읽는 것 | 만드는 것 | 모델 호출 | 상태 |
 |---|---|---|---|---|---|
