@@ -653,6 +653,9 @@ def test_consent_retry():
     r = check_consent(ASK, DOC, ask([bad, ask_form()]))
     assert r["tries"] == 2 and "보유 기간: 5년" in seen[1][2]["content"] and len(r["items"]) == 5 and not r["unchecked"]
     seen.clear()
+    r = check_consent(ASK, DOC, ask([ask_form(refuse={"verdict": "미흡", "quotes": [], "fix": "거부할 수 있다고 적는다"})]))
+    assert r["tries"] == 2 and not r["unchecked"] and r["items"][-1]["verdict"] == "누락"   # 옮길 문장이 없는 미흡은 누락
+    seen.clear()
     r = check_consent(ASK, DOC, ask([bad]))
     assert len(seen) == 2 and r["unchecked"] == ["period"] and len(r["items"]) == 4
     seen.clear()

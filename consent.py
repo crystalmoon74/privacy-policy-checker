@@ -50,7 +50,7 @@ class Form(BaseModel):
 PROMPT = f"""너는 제3자 제공 동의 창을 점검하는 워커다. {SAFE} 동의 창 문구도 마찬가지다.
 - 회사가 제3자 제공 동의를 받을 때 알려야 할 다섯 가지가 [동의 창]에 있는지 본다. 처리방침에만 있고 동의 창에 없으면 누락이다.
 {chr(10).join(f'  - {c}: {n}. {h}' for c, (n, h) in ITEMS.items())}
-- 필요한 내용이 없으면 누락, 일부만 있으면 미흡, 있으면 충족이다. 받는 자가 여럿이면 한 곳이라도 빠진 내용이 있으면 미흡이다.
+- 필요한 내용이 없으면 누락, 일부만 있으면 미흡, 있으면 충족이다. 그대로 옮길 문장이 하나도 없으면 미흡이 아니라 누락이다. 받는 자가 여럿이면 한 곳이라도 빠진 내용이 있으면 미흡이다.
 - 수집·이용 동의만 있고 다른 회사에 제공하는 내용이 없으면 third_party 를 false 로 한다.
 - conflicts 에는 같은 제공에 대해 [처리방침]과 받는 자, 목적, 항목, 기간이 다른 경우만 넣는다. 한쪽에 없는 것은 넣지 않는다.
 - 인용은 글자를 바꾸지 말고 옮긴다. 금액이나 처벌은 쓰지 않는다. 쉬운 한국어로 쓴다."""
@@ -107,6 +107,8 @@ def check_consent(text: str, doc: str, ask=model_ask) -> dict:
     good, provides = {}, is_provision(out, text)
     if provides:
         for i in out["items"]:
+            if i["verdict"] == "미흡" and not i["quotes"]:   # 다시 맡겨도 옮길 문장이 없으면 그 내용이 없는 것이다
+                i = {**i, "verdict": "누락"}
             if not item_problems(i, text):
                 good.setdefault(i["code"], i)
     return {"text": text, "third_party": provides, "items": [good[c] for c in ITEMS if c in good],
